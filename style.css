@@ -1,0 +1,393 @@
+ 
+ body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+.banner {
+    background-image: url(groupimg.jpg.jpg); /* Replace with your image path */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh; /* Adjust as needed */
+    width: 100%;
+}
+.header{
+    background-color: black;
+    opacity: 0.6;
+    padding: 0px 40px;
+}
+/* .image{
+    background-image: url(groupimg.jpg.jpg);
+   background-size: cover;
+   background-position: center;
+   width: 100%;
+   height: 200%;
+} */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* background: #333; */
+    padding: 5px 20px;
+} 
+.icon .logo {
+    color: rgb(0, 183, 255);
+    font-size: 24px;
+    font-weight: bold;
+    font-family:  Georgia;
+}
+.menu .mainMenu {
+    
+    list-style: none;
+    display: flex;
+    /* background-color: #333; */
+    margin: 0;
+    padding: 0;
+}
+
+.menu ul li {
+    
+    position: relative;
+}
+
+.menu ul li a {
+    text-decoration: none;
+    
+    color: #071289;
+    display: block;
+    padding: 12px 18px;
+    transition: background 0.3s ease;
+}
+
+.menu ul li:hover > a {
+    background: #000000;
+    color: white;
+}
+
+/* Dropdown menu style */
+.dropdownMenu {
+    list-style: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #444;
+    display: none;
+    padding: 0;
+    margin: 0;
+    min-width: 150px;
+    z-index: 1000;
+}
+
+.dropdownMenu li a {
+    padding: 10px 15px;
+    color: white;
+}
+
+.bodycontent{
+    margin: 0%;
+}
+
+/* Show dropdown on hover */
+.dropdown:hover .dropdownMenu {
+    display: block;
+}
+.menu ul li:hover{
+    background: #555555;
+}
+
+
+
+
+.welcome
+{
+    color: rgb(162, 26, 199);
+    text-align: center;
+    margin: 100px 00px;
+    width: 100%;
+    
+    font-size: 25px;
+}
+.touch{
+    color: #f4f4f4;
+    display: flex;
+    background-color: blue;
+    padding: 8px;
+    width: 200px;
+    justify-content: center;
+    margin: 40px auto ;
+    border-radius: 30px;
+}
+
+.touch:hover{
+    background-color: rgb(0, 0, 0);
+    cursor: pointer;
+    
+}
+.container{
+    width: 90%;
+    margin: auto;
+}
+
+.totalabout{
+    float: left;
+    width: 100%;
+    height: auto;
+    background-color: "red";
+}
+.about{
+    text-align: center;   
+}
+.abtcontent{
+    float: left;
+    width: 100%;
+    height: auto;
+   
+}
+.abtimg {
+    float: left;
+    width: 50%;
+    margin: auto; 
+      
+}
+.abttext{
+    float: left;
+    width: 40%;
+    margin: 0px 0px 0px 50px;
+}
+.abttext p{
+    margin: 0%;
+    line-height: 1.4;
+}
+.abttext ul{
+    line-height: 1.8;
+}
+.features{
+    text-align: center;
+     float: left;
+     width: 100%;
+     height: auto;
+     margin-top: 100px;     
+}
+.featsliders{
+    float: left;
+    width: 100%;
+}
+/* .mySlides{
+    float: left;
+    width: 100%;
+} */
+.featimg{
+    float: left;
+    width: 40%; 
+}
+ 
+/* .mySlides {
+    position: absolute;
+    width: 100%;
+    height: 300px;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+    z-index: 0;
+  } */
+  
+  /* .mySlides.active {
+    opacity: 1;
+    z-index: 1;
+  } */
+  /* .featsliders {
+    position: relative;
+    height: 300px; 
+    margin-top: 40px
+  }  */
+
+  .feattext{
+    float: left;
+    width: 50%;
+    margin-left: 40px;
+  } 
+
+  .featsliders {
+    overflow: hidden;
+    width: 100%;
+    height: 300px;
+    position: relative;
+  }
+  
+  .slider-container {
+    display: flex;
+    transition: transform 1s ease-in-out;
+    width: 100%; /* 4 slides, adjust if more/less */
+  }
+  
+  .mySlides {
+    width: 100%;
+    flex-shrink: 0;
+  }
+  .teams{
+    text-align: center;
+     float: left;
+     width: 100%;
+     height: auto;
+     margin-top: 100px;     
+}
+.teamimgcont{
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 30px;
+    margin-right: -15px;
+    margin-left: -15px;
+}
+.team1mgbox{
+   
+    width: 23%;
+    height: auto;
+}
+
+.timg {
+    position: relative;
+    display: inline-block;
+    width: 260px;
+  height: 240px;
+  overflow: hidden;
+  }
+  
+  /* .social-icons {
+    position: absolute;
+    top: 0;
+    left: 0%; 
+    width: 35px;
+    height: 240px;
+    display: flex;
+    flex-direction: column;  
+    gap: 15px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease; transition: all 0.4s ease;
+    background-color: #2545e6;
+  } */
+  .social-icons {
+    position: absolute;
+  top: 0;
+  left: -40px; 
+  width: 40px;
+  height: 100%;
+  background-color: #2545e6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  padding-top: 10px;
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.3s ease;
+  }
+
+  .timg:hover .social-icons {
+    left: 0;
+    opacity: 1;
+    pointer-events: auto;
+  }
+  
+
+  .social-icons a img {
+    width: 24px;
+    height: 24px;
+    transition: transform 0.2s;
+  }
+  
+  .social-icons a img:hover {
+    transform: scale(1.2);
+  }
+  
+.teamtext{
+      width: 100%;
+      text-align: left;
+      line-height: 0.7;
+}
+.teamname{ 
+    font: bold;
+    padding-left: 16px;
+    font-size: large;
+}
+.teamrole{
+    color: #4f494997;
+    padding-left: 16px;
+}
+.portfolio{
+    text-align: center;
+     float: left;
+     width: 100%;
+     height: auto;
+     margin-top: 100px; 
+}
+/* .portlist{
+    list-style: none;
+    display: flex;
+    
+}
+.portlist ul{
+    text-decoration: none;
+}
+.portlist li a {
+     display: flex;
+    background-color: rgb(108, 114, 114);
+   
+} */
+
+.portlist {
+    display: flex;
+    justify-content: center;  
+    margin-top: 40px;         
+}
+
+.portlist ul {
+    list-style: none;
+    display: flex;            
+    padding: 0;
+    margin: 0;
+}
+
+.portlist li {
+    margin: 0 10px;          
+}
+
+.portlist li a {
+    display: inline-block;
+    background-color: rgba(189, 194, 194, 0.518);
+    padding: 10px 20px;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    border-radius: 18px;
+    transition: background-color 0.3s ease;
+}
+
+.portlist li a:hover {
+    background-color: dodgerblue;
+}
+/* .portimgcont{
+    
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 30px;
+    margin-right: -15px;
+    margin-left: -15px;
+    
+} */
+
+.portimgcont {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(255px, 1fr));
+    gap: 30px;   
+  }
+  
+ 
+  .imgport{
+    /* height: 277.95px; */
+  }
